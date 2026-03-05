@@ -1,0 +1,113 @@
+{
+  "projectType": "saas",
+  "projectName": "HomeHunt",
+  "projectDescription": "A student-verified housing marketplace platform connecting OSU students with trusted housing options near campus.",
+  "theme": "palm",
+  "primaryColor": "#040404",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/browsing-listings",
+              "features/creating-listings",
+              "features/tour-scheduling",
+              "features/favorites-saves"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "guide/dashboard",
+              "guide/messaging",
+              "guide/profile-management",
+              "guide/search-filters"
+            ]
+          },
+          {
+            "group": "Safety & Security",
+            "pages": [
+              "security/verification",
+              "security/scam-detection",
+              "security/reporting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developer Reference",
+        "groups": [
+          {
+            "group": "Technical Overview",
+            "pages": [
+              "developers/architecture",
+              "developers/tech-stack",
+              "developers/setup"
+            ]
+          },
+          {
+            "group": "Database",
+            "pages": [
+              "developers/database/schema",
+              "developers/database/models",
+              "developers/database/rls-policies"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "developers/components/overview",
+              "developers/components/listings",
+              "developers/components/ui-library"
+            ]
+          },
+          {
+            "group": "Integration",
+            "pages": [
+              "developers/integration/supabase",
+              "developers/integration/authentication",
+              "developers/integration/storage"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Student-verified housing marketplace for OSU students",
+    "Browse and search listings with advanced filtering",
+    "Create and manage property/furniture listings",
+    "User dashboard with analytics and insights",
+    "Tour scheduling and availability management",
+    "Real-time messaging between users",
+    "Favorites and saved listings",
+    "Interactive 3D property viewer",
+    "Scam detection and reporting system",
+    "Campus area-based search"
+  ],
+  "publicApiSurface": [
+    "Authentication (Supabase Auth)",
+    "Listings CRUD operations",
+    "Profile management",
+    "Favorites/likes management",
+    "Tour scheduling",
+    "Messaging system",
+    "Photo upload and storage",
+    "Search and filtering",
+    "Reporting system",
+    "Analytics and metrics"
+  ]
+}
